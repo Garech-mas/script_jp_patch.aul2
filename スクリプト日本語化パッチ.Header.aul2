@@ -23,5 +23,5 @@
 Information=スクリプト日本語化パッチ {version} by Garech
 ; アクセスキー付き日本語リソース(弊作) が導入されている場合、自動的に適用されます
 ; https://github.com/Garech-mas/jp_akey.aul2
-SubLanguage=日本語(アクセスキー付き)
+SubLanguage=日本語(アクセスキー付き),Default
 
