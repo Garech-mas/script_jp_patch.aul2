@@ -1,0 +1,35 @@
+; @author azurite
+; @link https://github.com/azurite581/AviUtl2-DepthMapFilter
+[DepthMapFilter]
+DepthMapFilter=深度マップフィルタ(DepthMapFilter)
+GRAY=グレースケール (GRAY)
+AUTUMN=秋色 (AUTUMN)
+BONE=ボーン (BONE)
+JET=ジェット (JET)
+WINTER=冬色 (WINTER)
+RAINBOW=レインボー (RAINBOW)
+OCEAN=オーシャン (OCEAN)
+SUMMER=夏色 (SUMMER)
+SPRING=春色 (SPRING)
+COOL=クール (COOL)
+HSV=HSV (HSV)
+PINK=ピンク (PINK)
+HOT=ホット (HOT)
+PARULA=パルラ (PARULA)
+MAGMA=マグマ (MAGMA)
+INFERNO=インフェルノ (INFERNO)
+PLASMA=プラズマ (PLASMA)
+VIRIDIS=ビリディス (VIRIDIS)
+CIVIDIS=シビディス (CIVIDIS)
+TWILIGHT=トワイライト (TWILIGHT)
+TWILIGHT_SHIFTED=トワイライトシフト (TWILIGHT_SHIFTED)
+TURBO=ターボ (TURBO)
+DEEPGREEN=ディープグリーン (DEEPGREEN)
+; @link https://github.com/azurite581/AviUtl2-GradientEditor
+[GradientMap@GradientEditor]
+GradientMap@GradientEditor=グラデーションマップ@GradientEditor(GradientMap)
+[MultiGradient@GradientEditor]
+MultiGradient@GradientEditor=多色グラデーション@GradientEditor(MultiGradient)
+; @link https://github.com/azurite581/AviUtl2-Hex-Tiling
+[Hex-Tiling]
+Hex-Tiling=六角形タイル(Hex-Tiling)

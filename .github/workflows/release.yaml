@@ -30,9 +30,10 @@ jobs:
           experimental: true
 
       - name: Prepare artifacts
-        shell: bash
-        run: |
-          au2 release --set-version "${{ github.event.inputs.version }}"
+        shell: pwsh
+        env:
+          RELEASE_VERSION: ${{ inputs.version }}
+        run: ./tools/Build-Push.ps1 -Version $env:RELEASE_VERSION
 
       - name: Create GitHub Release
         env:

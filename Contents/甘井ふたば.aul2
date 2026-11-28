@@ -1,0 +1,38 @@
+; @author 甘井ふたば
+; @link https://tourmaline-rock-7c0.notion.site/AviUtl-Script-178bea655f6480208a75fc94e60244ad
+[AudioSpectrum_01@DTMer Starter Kit]
+AudioSpectrum_01@DTMer Starter Kit=音声波形01@DTMer Starter Kit(AudioSpectrum_01)
+[AudioSpectrum_02@DTMer Starter Kit]
+AudioSpectrum_02@DTMer Starter Kit=音声波形02@DTMer Starter Kit(AudioSpectrum_02)
+[AudioSpectrum_03@DTMer Starter Kit]
+AudioSpectrum_03@DTMer Starter Kit=音声波形03@DTMer Starter Kit(AudioSpectrum_03)
+[AudioSpectrum_04@DTMer Starter Kit]
+AudioSpectrum_04@DTMer Starter Kit=音声波形04@DTMer Starter Kit(AudioSpectrum_04)
+[AudioSpectrum_05@DTMer Starter Kit]
+AudioSpectrum_05@DTMer Starter Kit=音声波形05@DTMer Starter Kit(AudioSpectrum_05)
+[BitterDance@DTMer Starter Kit]
+BitterDance@DTMer Starter Kit=ビターダンス@DTMer Starter Kit(BitterDance)
+[BPM_Sync@DTMer Starter Kit]
+BPM_Sync@DTMer Starter Kit=BPM同期@DTMer Starter Kit(BPM_Sync)
+[MIDI_ChordDetection@DTMer Starter Kit]
+MIDI_ChordDetection@DTMer Starter Kit=MIDIコード検出@DTMer Starter Kit(MIDI_ChordDetection)
+[MIDI_ChordTone@DTMer Starter Kit]
+MIDI_ChordTone@DTMer Starter Kit=MIDIコード構成音表示@DTMer Starter Kit(MIDI_ChordTone)
+[MIDI_Visualizer@DTMer Starter Kit]
+MIDI_Visualizer@DTMer Starter Kit=MIDI表示@DTMer Starter Kit(MIDI_Visualizer)
+[MIDI_Visualizer_2@DTMer Starter Kit]
+MIDI_Visualizer_2@DTMer Starter Kit=MIDI表示2@DTMer Starter Kit(MIDI_Visualizer)
+[PlayBar@DTMer Starter Kit]
+PlayBar@DTMer Starter Kit=再生バー@DTMer Starter Kit(PlayBar)
+[PlayTime@DTMer Starter Kit]
+PlayTime@DTMer Starter Kit=再生時間表示@DTMer Starter Kit(PlayTime)
+[SoundSync_Cumulative@DTMer Starter Kit]
+SoundSync_Cumulative@DTMer Starter Kit=音声同期(累積)@DTMer Starter Kit(SoundSync_Cumulative)
+[SoundSync_Live@DTMer Starter Kit]
+SoundSync_Live@DTMer Starter Kit=音声同期(動的)@DTMer Starter Kit(SoundSync_Live)
+[StereoImager@DTMer Starter Kit]
+StereoImager@DTMer Starter Kit=ステレオイメージャー@DTMer Starter Kit(StereoImager)
+[TimeSignature@DTMer Starter Kit]
+TimeSignature@DTMer Starter Kit=拍子表示@DTMer Starter Kit(TimeSignature)
+[VolumeMeter@DTMer Starter Kit]
+VolumeMeter@DTMer Starter Kit=音量メーター@DTMer Starter Kit(VolumeMeter)

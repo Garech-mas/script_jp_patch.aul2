@@ -1,0 +1,17 @@
+; @author ぞぷてい
+; @link https://gist.github.com/zopty/51deda495876451c1dcfb09ceb05345d
+[OpticalFlowMotionBlur]
+OpticalFlowMotionBlur=疑似モーションブラー(OpticalFlowMotionBlur)
+; @link https://github.com/zopty/reverb-auf2
+[Reverb Effect]
+Reverb Effect=リバーブ(Reverb Effect)
+Mix=ミックス
+Decay=残響時間
+Soft=減衰率
+Cross=左右混合
+; @link https://github.com/zopty/SmoothNoise
+[SmoothNoise]
+SmoothNoise=スムースノイズ(SmoothNoise)
+; @link https://gist.github.com/zopty/273ce58f4cf2cb900a08b5ce7f246cf4
+[TrueNoise]
+TrueNoise=本当のノイズ(TrueNoise)

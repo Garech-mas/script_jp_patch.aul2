@@ -1,0 +1,11 @@
+; @author かろてら
+; @link https://github.com/karoterra/aviutl2-ColorVisionSimulation
+[色覚シミュレーションKR]
+色覚シミュレーションKR=色覚シミュレーションKR
+Severity=強度
+Type=タイプ
+Normal=通常
+Protan=1型色覚(P型)
+Deutan=2型色覚(D型)
+Tritan=3型色覚(T型)
+Achromat=全色盲

@@ -1,0 +1,26 @@
+; @author namacream
+; @link https://x.com/namacream_/status/1945511815250940401
+[Datamosh]
+Datamosh=データモッシュ(Datamosh)
+Motion Str=変形の強さ
+Scale X=Xスケール
+Scale Y=Yスケール
+Seed Layer=元画像レイヤー
+Map Layer=動きレイヤー
+Freeze(Melting)=変形を止める
+Map is Vector=動きレイヤーをベクトルとして扱う
+Output Flow=動きの可視化
+[MiterOutline]
+MiterOutline=角立ち縁取り(MiterOutline)
+[MiterText]
+MiterText=角立ちテキスト(MiterText)
+[TV Simulator]
+TV Simulator=レトロテレビ風(TV Simulator)
+DigitalZoom=デジタルズーム
+ApertureGrill=縦すじ
+Interlacing=走査線
+LineSync=横安定度
+VerticalSync=縦安定度
+ScanPhasing=チラつき
+Phosphorescence=残光感
+StaticNoise=砂嵐ノイズ

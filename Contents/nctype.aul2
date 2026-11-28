@@ -1,0 +1,10 @@
+; @author nctype
+; @link https://github.com/nctype/aviutl2_script_AutoBlendLight
+[AutoBlendLight]
+AutoBlendLight=自動背景なじませ(AutoBlendLight)
+; @link https://github.com/nctype/aviutl2_script_Pixelizer
+[Pixelizer]
+Pixelizer=ドット絵化(Pixelizer)
+; @link https://github.com/nctype/aviutl2_script_RainOnPane
+[RainOnPane]
+RainOnPane=雨濡れ窓ガラス(RainOnPane)

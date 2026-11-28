@@ -1,0 +1,7 @@
+; @author なたのこ
+; @link https://github.com/Natadecoco2539/AviUtl2-SoftAnchorBone
+[SoftAnchorBone]
+SoftAnchorBone=3点アンカーボーン(SoftAnchorBone)
+; @link https://github.com/Natadecoco2539/AviUtl2-TextBackplate
+[TextBackplate]
+TextBackplate=テキスト背面図形(TextBackplate)

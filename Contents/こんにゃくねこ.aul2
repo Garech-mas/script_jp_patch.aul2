@@ -1,0 +1,190 @@
+; @author こんにゃくねこ
+; @link https://github.com/CatWithNeko/aviutl2-scripts
+[3x3Filter]
+3x3Filter=3×3フィルタ(3x3Filter)
+Mult=強さ
+[Canny]
+Canny=Cannyエッジ抽出(Canny)
+Blur=ぼかし
+High=高しきい値
+Low=低しきい値
+Connect=連結回数
+[Chromatic Aberration]
+Chromatic Aberration=色収差(Chromatic Aberration)
+X=ずれX
+Y=ずれY
+CenterX=中心X
+CenterY=中心Y
+Zoom=拡大率
+Channel=色チャンネル
+Bidrectional=双方向
+[Colorama]
+Colorama=簡易コロラマ(Colorama)
+Shift=ずらし
+Cycle=周期
+Step=段階
+Color1=色1
+Color2=色2
+Color3=色3
+Color4=色4
+Color5=色5
+Color6=色6
+Lum Mode=輝度モード
+bt-601=BT.601
+bt-709=BT.709
+bt-2020=BT.2020
+mean=平均
+Invert=反転
+Blend Mode=合成モード
+none=通常
+add=加算
+sub=減算
+mul=乗算
+screen=スクリーン
+overlay=オーバーレイ
+light=比較(明)
+dark=比較(暗)
+brightness=輝度
+chroma=色差
+shadow=陰影
+light_dark=明暗
+diff=差分
+alpha_add=アルファ加算
+alpha_max=アルファ最大
+alpha_sub=アルファ減算
+alpha_add2=アルファ加算2
+mix=合成量
+[Composite]
+Composite=フィルタ前後合成(Composite)
+Opacity=不透明度
+Blend Mode=合成モード
+none=通常
+add=加算
+sub=減算
+mul=乗算
+screen=スクリーン
+overlay=オーバーレイ
+light=比較(明)
+dark=比較(暗)
+brightness=輝度
+chroma=色差
+shadow=陰影
+light_dark=明暗
+diff=差分
+alpha_add=アルファ加算
+alpha_max=アルファ最大
+alpha_sub=アルファ減算
+alpha_add2=アルファ加算2
+Reverse=反転
+[Dither]
+Dither=ザラザラ二値化(Dither)
+threshold=しきい値
+strength=強さ
+seed=シード
+size=サイズ
+Color1=色1
+Color2=色2
+[Erosion]
+Erosion=縁削り(Erosion)
+strength=強さ
+[Exposure]
+Exposure=露光量(Exposure)
+Gamma=ガンマ
+Offset=オフセット
+[Gamma]
+Gamma=ガンマ補正(Gamma)
+[Halftone]
+Halftone=ハーフトーン(Halftone)
+Size=サイズ
+Scale=拡大率
+Blur=ぼかし
+Color1=色1
+Color2=色2
+Blend=合成
+BlendMode=合成モード
+Mix=合成量
+[Leave Color]
+Leave Color=色抜き(Leave Color)
+Threshold=しきい値
+Color=保持色
+Lum Mode=輝度モード
+Mean=平均
+Invert=反転
+[Lens]
+Lens=レンズ補正(Lens)
+Distortion=歪み量
+Pow=指数
+Limit=下限
+[Level]
+Level=レベル補正(Level)
+Min=最小
+Max=最大
+[LongShadow]
+LongShadow=ロングシャドウ(LongShadow)
+Length=長さ
+Angle=角度
+Alpha=不透明度
+Start=開始色
+Grad=グラデーション
+End=終了色
+Transparent=先端を透過
+ShadowOnly=影のみ
+FixRotate=影の角度を固定
+Flat=フラット化
+[MaxMin]
+MaxMin=最大最小(MaxMin)
+Max/Min=最大/最小
+Scale=範囲
+Angle=角度
+[SelfDisplace]
+SelfDisplace=自己ディスプレイス(SelfDisplace)
+Off X=オフセットX
+Off Y=オフセットY
+Rotate=回転
+Zoom=拡大率
+Zoom X=横拡大率
+Zoom Y=縦拡大率
+Blur=ぼかし
+Rel R=R影響
+Rel G=G影響
+Rel B=B影響
+Mode=モード
+Luminance (BT.601)=輝度 (BT.601)
+Luminance (BT.709)=輝度 (BT.709)
+Luminance (BT.2020)=輝度 (BT.2020)
+Mean=平均
+Invert=反転
+Bidirectional=双方向
+[Turbulent]
+Turbulent=タービュレント(Turbulent)
+Amount=歪み量
+Scale=拡大率
+Speed=変化速度
+Seed=シード
+Blur=ぼかし
+Expansion=領域拡張
+[Wave Warp]
+Wave Warp=ラスター(Wave Warp)
+Amp=振幅
+Length=波長
+Phase=位相
+speed=周期
+Angle=角度
+Expand=領域拡張
+Type=波形
+sin=正弦波
+saw=ノコギリ波
+tri=三角波
+square=矩形波
+[Tonecurve_C]
+Tonecurve_C=トーンカーブ(時間制御)(Tonecurve_C)
+[Mosaic_C]
+Mosaic_C=モザイクC(Mosaic_C)
+Size=サイズ
+sizeX=横サイズ
+sizeY=縦サイズ
+[AlphaDither]
+AlphaDither=ディザ合成(AlphaDither)
+Alpha=不透明度
+Size=サイズ
+Seed=シード

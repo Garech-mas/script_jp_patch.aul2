@@ -1,0 +1,9 @@
+; @author Gohankaiju
+; @link https://github.com/Gohankaiju/aviutl2-rich-audio-spectrum
+[rich-audio-spectrum]
+rich-audio-spectrum=リッチな音声波形(rich-audio-spectrum)
+Auto=自動
+Preview=プレビュー
+Balanced=バランス
+High=高品質
+Export=出力時

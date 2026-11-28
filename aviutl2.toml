@@ -6,8 +6,9 @@ version = "YYYY.MM.DD"
 
 # --- original ---
 [artifacts.original]
-source = "スクリプト日本語化パッチ.aul2"
+source = "release/スクリプト日本語化パッチ.aul2"
 destination = "Language/スクリプト日本語化パッチ.aul2"
+build = ["pwsh -NoProfile -File ./tools/Join-Aul2.ps1", "pwsh -NoProfile -File ./tools/Make-Script-List.ps1"]
 
 [artifacts.original.profiles.release]
 enabled = true

@@ -1,0 +1,10 @@
+; @author 名無し｡
+; @link https://github.com/sevenc-nanashi/disassembler.anm2
+[disassembler.anm2]
+disassembler.anm2=パーツ分割(disassembler.anm2)
+; @link https://github.com/sevenc-nanashi/transform_specific_chars.anm2
+[transform_specific_chars.anm2]
+transform_specific_chars.anm2=特定文字変形(transform_specific_chars.anm2)
+; @link https://github.com/sevenc-nanashi/budoux.obj2
+[budoux.obj2]
+budoux.obj2=自動改行テキスト(budoux.obj2)

@@ -1,0 +1,32 @@
+; @author 猫愛
+; @link https://github.com/nea-c/aviutl2_script_Alignment
+[Alignment]
+Alignment=配置EX(Alignment)
+; @link https://github.com/nea-c/aviutl2_script_BezierPath
+[BezierPath]
+BezierPath=ベジェパス移動(BezierPath)
+; @link https://github.com/nea-c/aviutl2_script_Loop
+[Loop]
+Loop=画像ループEX(Loop)
+; @link https://github.com/nea-c/aviutl2_script_Scatter
+[Scatter]
+Scatter=拡散(Scatter)
+progress=拡散度
+seed=シード
+x(min)=最小X
+x(max)=最大X
+y(min)=最小Y
+y(max)=最大Y
+z(min)=最小Z
+z(max)=最大Z
+rx(min)=最小X軸回転
+rx(max)=最大X軸回転
+ry(min)=最小Y軸回転
+ry(max)=最大Y軸回転
+rz(min)=最小Z軸回転
+rz(max)=最大Z軸回転
+zoom(min)=最小拡大率
+zoom(max)=最大拡大率
+; @link https://github.com/nea-c/aviutl2_script_ZoomJustFit
+[ZoomJustFit]
+ZoomJustFit=画面フィット(ZoomJustFit)

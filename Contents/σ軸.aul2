@@ -1,0 +1,24 @@
+; @author σ軸
+; @link https://github.com/sigma-axis/aviutl2_script_AutoClipping_S
+[AutoClipping_S]
+AutoClipping_S=ぴったりクリッピングσ(AutoClipping_S)
+; @link https://github.com/sigma-axis/aviutl2_script_ColoredCollar_S
+[ColoredCollar_S]
+ColoredCollar_S=色付き縁取りσ(ColoredCollar_S)
+; @link https://github.com/sigma-axis/aviutl2_script_Histogram_S
+[Histogram_S]
+Histogram_S=ヒストグラムσ(Histogram_S)
+; @link https://github.com/sigma-axis/aviutl2_script_GroundShadow2_S
+[GroundShadow2_S]
+GroundShadow2_S=影落とし2σ(GroundShadow2_S)
+; @link https://github.com/sigma-axis/aviutl2_script_PageRoll_S
+[PageRoll_S]
+PageRoll_S=ページ丸めσ(PageRoll_S)
+[PageRoll_S(シーンチェンジ)]
+PageRoll_S(シーンチェンジ)=ページ丸めσ(シーンチェンジ)(PageRoll_S)
+; @link https://github.com/sigma-axis/aviutl2_script_PixelSnap_S
+[PixelSnap_S]
+PixelSnap_S=ピクセル揃えσ(PixelSnap_S)
+; @link https://github.com/sigma-axis/aviutl2_script_RadRotDirBlur_S
+[RadRotDirBlur_S]
+RadRotDirBlur_S=放射回転方向ブラーσ(RadRotDirBlur_S)
