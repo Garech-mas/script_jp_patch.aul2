@@ -18,6 +18,12 @@ BPM_Sync@DTMer Starter Kit=BPM同期@DTMer Starter Kit(BPM_Sync)
 MIDI_ChordDetection@DTMer Starter Kit=MIDIコード検出@DTMer Starter Kit(MIDI_ChordDetection)
 [MIDI_ChordTone@DTMer Starter Kit]
 MIDI_ChordTone@DTMer Starter Kit=MIDIコード構成音表示@DTMer Starter Kit(MIDI_ChordTone)
+[MIDI_NoteTrigger@DTMer Starter Kit]
+MIDI_NoteTrigger@DTMer Starter Kit=MIDI音ごと値変化@DTMer Starter Kit(MIDI_NoteTrigger)
+[MIDI_Sync(Low)@DTMer Starter Kit]
+MIDI_Sync(Low)@DTMer Starter Kit=MIDI最低音同期@DTMer Starter Kit(MIDI_Sync(Low))
+[MIDI_Sync(High)@DTMer Starter Kit]
+MIDI_Sync(High)@DTMer Starter Kit=MIDI最高音同期@DTMer Starter Kit(MIDI_Sync(High))
 [MIDI_Visualizer@DTMer Starter Kit]
 MIDI_Visualizer@DTMer Starter Kit=MIDI表示@DTMer Starter Kit(MIDI_Visualizer)
 [MIDI_Visualizer_2@DTMer Starter Kit]
@@ -36,3 +42,25 @@ StereoImager@DTMer Starter Kit=ステレオイメージャー@DTMer Starter Kit(
 TimeSignature@DTMer Starter Kit=拍子表示@DTMer Starter Kit(TimeSignature)
 [VolumeMeter@DTMer Starter Kit]
 VolumeMeter@DTMer Starter Kit=音量メーター@DTMer Starter Kit(VolumeMeter)
+[Audio_Sync@DTMer Extension Kit]
+Audio_Sync@DTMer Extension Kit=音声同期@DTMer Extension Kit(Audio_Sync)
+[AulCity@DTMer Extension Kit]
+AulCity@DTMer Extension Kit=音声波形表示@DTMer Extension Kit(AulCity)
+[AulMountain@DTMer Extension Kit]
+AulMountain@DTMer Extension Kit=山型スペクトラム@DTMer Extension Kit(AulMountain)
+[AulNation@DTMer Extension Kit]
+AulNation@DTMer Extension Kit=円形スペクトラム@DTMer Extension Kit(AulNation)
+[AulNation_P@DTMer Extension Kit]
+AulNation_P@DTMer Extension Kit=パーティクルスペクトラム@DTMer Extension Kit(AulNation_P)
+[AulVillage@DTMer Extension Kit]
+AulVillage@DTMer Extension Kit=PCM波形表示@DTMer Extension Kit(AulVillage)
+[VU_Meterもどき@DTMer Extension Kit]
+VU_Meterもどき@DTMer Extension Kit=VUメーターもどき@DTMer Extension Kit(VU_Meterもどき)
+[Waveform@DTMer Extension Kit]
+Waveform@DTMer Extension Kit=時系列音声波形@DTMer Extension Kit(Waveform)
+[Easing_Receptor@AUL Receptor]
+Easing_Receptor@AUL Receptor=イージング適用元@AUL Receptor(Easing_Receptor)
+[MIDI_Receptor@AUL Receptor]
+MIDI_Receptor@AUL Receptor=MIDI適用元@AUL Receptor(MIDI_Receptor)
+[Audio_Receptor@AUL Receptor]
+Audio_Receptor@AUL Receptor=音声適用元@AUL Receptor(Audio_Receptor)

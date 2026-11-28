@@ -2,11 +2,12 @@
 ; @link https://github.com/SagyouDarui900/AviUtl2-Script-GB_Style
 [GB_Style]
 GB_Style=ゲームボーイ風(GB_Style)
+; @link https://github.com/SagyouDarui900/glow_sd.anm2
+[glow_sd]
+glow_sd=グロー_sd(glow_sd)
 ; @link https://github.com/SagyouDarui900/AviUtl2_Script_SagyouDarui
 [gliter]
 gliter=キラキラ化(gliter)
-[glow_sd]
-glow_sd=グロー_sd(glow_sd)
 [Grid Noise Animator]
 Grid Noise Animator=グリッドノイズ(Grid Noise Animator)
 [Quantize]
@@ -18,6 +19,9 @@ StreamRibbon=波形リボン(StreamRibbon)
 [TwoSidedRibbon]
 TwoSidedRibbon=両面リボン(TwoSidedRibbon)
 ; @author 🈂️行(移植)
+; @link https://github.com/SagyouDarui900/kaimetsu.anm2
+[kaimetsu]
+kaimetsu=か　い　め　つ(kaimetsu)
 ; @link https://github.com/SagyouDarui900/OpticsCompensation_s_for_AviUtl2
 [OpticsCompensation_s]
 OpticsCompensation_s=レンズ補正(OpticsCompensation_s)

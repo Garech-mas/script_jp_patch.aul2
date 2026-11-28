@@ -5,6 +5,57 @@ Alignment=配置EX(Alignment)
 ; @link https://github.com/nea-c/aviutl2_script_BezierPath
 [BezierPath]
 BezierPath=ベジェパス移動(BezierPath)
+; @link https://github.com/nea-c/aviutl2_script_LongShadowN
+[LongShadowN]
+LongShadowN=ロングシャドウ(LongShadowN)
+Type=投影方式
+Directional=平行
+Radial=放射
+Inverse Radial=逆放射
+Quality=計算精度
+Output Quality=出力画質
+Draft=下書き
+Standard=標準
+High=高画質
+Ultra=最高
+Shadow=影設定
+Direction=角度
+Length=長さ
+Softness=先端ぼかし
+Source=光源基準
+Anchor=座標
+Layer=レイヤー
+X=光源X
+Y=光源Y
+Fade=フェード
+Fade In=根元フェード
+Fade Out=先端フェード
+Shadow Color=影の色
+Color=色
+Mix=合成率
+Opacity=不透明度
+Object Color=オブジェクトの色
+Texture=テクスチャ
+Mode=モード
+None=なし
+1D=1次元
+2D=2次元
+Offset X=位置X
+Offset Y=位置Y
+Mapping=配置方法
+Stretch=引き伸ばし
+Fit=内接
+Fill=外接
+Original=原寸
+Scale=拡大率
+Link Scale=縦横比固定
+Scale X=X拡大率
+Scale Y=Y拡大率
+Repeat=繰り返し
+Following Effects=後続効果
+Apply To=適用先
+Whole=全体
+Shadow Only=影のみ
 ; @link https://github.com/nea-c/aviutl2_script_Loop
 [Loop]
 Loop=画像ループEX(Loop)

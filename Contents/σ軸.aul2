@@ -11,6 +11,9 @@ Histogram_S=ヒストグラムσ(Histogram_S)
 ; @link https://github.com/sigma-axis/aviutl2_script_GroundShadow2_S
 [GroundShadow2_S]
 GroundShadow2_S=影落とし2σ(GroundShadow2_S)
+; @link https://github.com/sigma-axis/aviutl2_script_MovingMosaic_S
+[MovingMosaic_S]
+MovingMosaic_S=動くモザイクσ(MovingMosaic_S)
 ; @link https://github.com/sigma-axis/aviutl2_script_PageRoll_S
 [PageRoll_S]
 PageRoll_S=ページ丸めσ(PageRoll_S)

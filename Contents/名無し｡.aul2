@@ -2,6 +2,9 @@
 ; @link https://github.com/sevenc-nanashi/disassembler.anm2
 [disassembler.anm2]
 disassembler.anm2=パーツ分割(disassembler.anm2)
+; @link https://github.com/sevenc-nanashi/extra_blend_mode.anm2
+[extra_blend_mode.anm2]
+extra_blend_mode.anm2=合成モード拡張(extra_blend_mode.anm2)
 ; @link https://github.com/sevenc-nanashi/transform_specific_chars.anm2
 [transform_specific_chars.anm2]
 transform_specific_chars.anm2=特定文字変形(transform_specific_chars.anm2)

@@ -5,6 +5,15 @@ AutoBlendLight=自動背景なじませ(AutoBlendLight)
 ; @link https://github.com/nctype/aviutl2_script_Pixelizer
 [Pixelizer]
 Pixelizer=ドット絵化(Pixelizer)
+; @link https://github.com/nctype/aviutl2_script_PuniCollision
+[PuniCollision]
+PuniCollision=ぷにぷに変形(PuniCollision)
 ; @link https://github.com/nctype/aviutl2_script_RainOnPane
 [RainOnPane]
 RainOnPane=雨濡れ窓ガラス(RainOnPane)
+; @link https://github.com/nctype/aviutl2_script_ReflectionOnPane
+[ReflectionOnPane]
+ReflectionOnPane=窓ガラス反射(ReflectionOnPane)
+; @link https://github.com/nctype/aviutl2_script_SomethingLikeGlitch
+[SomethingLikeGlitch]
+SomethingLikeGlitch=グリッチっぽいもの(SomethingLikeGlitch)
